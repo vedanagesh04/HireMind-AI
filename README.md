@@ -226,8 +226,3 @@ Keep a backup of `DATA_KEY` from `.env`. Without it, stored data cannot be read.
 - [Security](docs/08_security.md)
 - [Testing](docs/09_testing.md)
 
-## Screenshots (demo mode)
-
-![HR dashboard](docs/screenshots/overview.png)
-![Candidate ranking](docs/screenshots/ranking.png)
-![Reranking](docs/screenshots/reranking.png)
